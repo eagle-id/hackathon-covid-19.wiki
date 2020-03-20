@@ -13,3 +13,5 @@ Este desafio consiste em desenvolver chat de atendimento, que possibilite que o 
 Para aceitar este desafio basta clicar aqui. 
 
 ### Chat por vídeo para tele-consulta
+
+Link para referência: https://drive.google.com/open?id=1Qk3xC3flznblP4RcjocULvD4H3j39T-J
