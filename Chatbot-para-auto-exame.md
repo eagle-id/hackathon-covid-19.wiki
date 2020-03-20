@@ -22,6 +22,10 @@ _**Obs:** Idosos também fazem parte do Grupo de Risco, porém esse dado deverá
 * Houve contato com pessoas que foram infectadas com corona vírus **nos últimos 14 dias.** 
 * Viagens para outros países e/ou regiões do Brasil onde há o surto de COVID-19 (e.g. **Itália, China, São Paulo, Porto Alegre, etc..**).
 * Houve contato com pessas que estiveram em locais com o surto de COVID-19.
+* Participação recente em eventos com grande quantidade de pessoas (ex: Shoppings, estádios, festas)
+* Houve deslocamento até locais com mais de 10 pessoas
+
+**Obs:** Os textos são apenas exemplos, caso a equipe sinta necessidade os mesmos podem ser alterados para que facilitem a usabilidade da aplicação. 
 
 4. Ser capaz de diferenciar sintomas graves de sintomas considerados leves. Ex:
 * **Sintomas graves:** Insuficiência respiratória, febre alta persistente (acima de 39° por 3 dias seguidos ou mais);
