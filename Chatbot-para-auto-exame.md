@@ -12,8 +12,12 @@ A solução deverá conter uma lista com os sintomas comuns ao corona vírus e d
 
 2. Possibilitar que o usuário preencha informações relevantes que o identifiquem como alguém do **Grupo de Risco** como: 
 
-* Se é portador de doenças crônicas - **Hipertensão arterial, Diabetes, Câncer, etc..**
-* Se possui doenças cardiovasculares ou pulmonares - **Asma, Bronquite, Arritmia Cardíaca, etc..**
+* Portadores de insuficiência renal crônica
+* Portadores de doença respiratória crônica (ex: Asma, Bronquite)
+* Portadores de doenças cardiovasculares (ex: Arritmia Cardíaca)
+* Hipertensos
+* Diabéticos
+* Paciente Oncológicos (está se tratando ou recuperando de tratamentos contra o câncer)
 * Gestantes
 
 _**Obs:** Idosos também fazem parte do Grupo de Risco, porém esse dado deverá ser coletado no preenchimento da data de nascimento em [**Dados Pessoais**](https://github.com/eagle-id/hackathon-covid-19/wiki/_new#dados-pessoais)_
