@@ -9,6 +9,6 @@ A funcionalidade do chat deverá permitir que:
 * Deverá possuir um histórico com as mensagens anteriores
 * O atendente deverá ser capaz de visualizar um prontuário online (o modo de exibição dos dados fica a critério da equipe), entre esses dados constariam:
 
-  **Dados Pessoais** (_Nome, telefone e data de nascimento_)
+  **- Dados Pessoais** (_Nome, telefone e data de nascimento_)
 
-  **Sintomas**
+  **- Sintomas**
