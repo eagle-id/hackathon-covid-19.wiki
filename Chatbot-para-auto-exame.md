@@ -17,7 +17,7 @@ A solução deverá conter uma lista com os sintomas comuns ao corona vírus e d
 * Se possui doenças cardiovasculares ou pulmonares - **Asma, Bronquite, Arritmia Cardíaca, etc..**
 * Gestantes
 
-_**Obs:** Idosos também fazem parte do Grupo de Risco, porém esse dado deverá ser coletado no preenchimento dos [**Dados Pessoais**](https://github.com/eagle-id/hackathon-covid-19/wiki/_new#dados-pessoais)_
+_**Obs:** Idosos também fazem parte do Grupo de Risco, porém esse dado deverá ser coletado no preenchimento da data de nascimento em [**Dados Pessoais**](https://github.com/eagle-id/hackathon-covid-19/wiki/_new#dados-pessoais)_
 
 3. Ser capaz de diferenciar sintomas graves de sintomas considerados leves. Ex:
 * **Sintomas graves:** Insuficiência respiratória, febre alta persistente (acima de 39° por 3 dias seguidos ou mais);
