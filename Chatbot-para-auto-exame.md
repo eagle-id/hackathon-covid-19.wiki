@@ -18,7 +18,12 @@ A solução deverá conter uma lista com os sintomas comuns ao corona vírus e d
 
 _**Obs:** Idosos também fazem parte do Grupo de Risco, porém esse dado deverá ser coletado no preenchimento da data de nascimento em [**Dados Pessoais**](https://github.com/eagle-id/hackathon-covid-19/wiki/_new#dados-pessoais)_
 
-3. Ser capaz de diferenciar sintomas graves de sintomas considerados leves. Ex:
+3. Possibilitar que o usuário possa responder ou escolher opções onde seja possível identificar se o mesmo teve algum **Contato de Risco**. _Ex: 
+* Houve contato com pessoas que foram infectadas com corona vírus **nos últimos 14 dias.** 
+* Viagens para outros países e/ou regiões do Brasil onde há o surto de COVID-19 (e.g. **Itália, China, São Paulo, Porto Alegre, etc..**).
+* Houve contato com pessas que estiveram em locais com o surto de COVID-19.
+
+4. Ser capaz de diferenciar sintomas graves de sintomas considerados leves. Ex:
 * **Sintomas graves:** Insuficiência respiratória, febre alta persistente (acima de 39° por 3 dias seguidos ou mais);
 * **Sintomas leves:** Coriza, dor de cabeça
 
