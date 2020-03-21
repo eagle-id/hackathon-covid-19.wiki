@@ -40,3 +40,7 @@ _**Obs:** Idosos também fazem parte do Grupo de Risco, porém esse dado deverá
 ```Os sintomas mais comuns do COVID-19 são febre, cansaço e tosse seca. Alguns pacientes podem ter dores, congestão nasal, corrimento nasal, dor de garganta ou diarréia. Esses sintomas geralmente são leves e começam gradualmente. Algumas pessoas são infectadas, mas não apresentam sintomas e não se sentem mal. A maioria das pessoas (cerca de 80%) se recupera da doença sem precisar de tratamento especial. Cerca de 1 em cada 6 pessoas que recebe COVID-19 fica gravemente doente e desenvolve dificuldade em respirar. As pessoas idosas e as que têm problemas médicos subjacentes, como pressão alta, problemas cardíacos ou diabetes, têm maior probabilidade de desenvolver doenças graves. Pessoas com febre, tosse e dificuldade em respirar devem procurar atendimento médico.```
 
 Link para maiores informações: [Q&A Sobre Corona Vírus - OMS (em inglês)](https://www.who.int/news-room/q-a-detail/q-a-coronaviruses)
+
+5. Enviar salvar os dados capturados enviando apara uma serviço externo.
+
+6. Ser capaz de baseado no resultado calculado das recomendação de direcionamentos ao usuário preferencialamente que esse sejão confuguraveis. 
