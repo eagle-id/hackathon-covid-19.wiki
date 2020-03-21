@@ -41,6 +41,6 @@ _**Obs:** Idosos também fazem parte do Grupo de Risco, porém esse dado deverá
 
 Link para maiores informações: [Q&A Sobre Corona Vírus - OMS (em inglês)](https://www.who.int/news-room/q-a-detail/q-a-coronaviruses)
 
-5. Enviar salvar os dados capturados enviando apara uma serviço externo.
+5. Salvar os dados capturados, enviando-os para uma serviço externo.
 
-6. Ser capaz de baseado no resultado calculado das recomendação de direcionamentos ao usuário preferencialamente que esse sejão confuguraveis. 
+6. Referente aos resultados calculados das recomendações de direcionamentos ao usuário, permitir que estes resultados sejam configuráveis.
