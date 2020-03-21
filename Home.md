@@ -17,5 +17,8 @@ Para aceitar este desafio basta clicar [aqui](https://github.com/eagle-id/hackat
 ---
 
 ### Chat por vídeo para tele-consulta
+Este desafio consiste em desenvolver um chat para atendimento por vídeo, que possibilite que um atendente receba a chamada de um para realzação de uma tele-consulta. A solução deverá levar em conta a possibilidade de haver um baixo número de atendentes disponíveis e/ou um alto número de usuários solicitando atendimento. Questões como **recursos disponíveis em dispositivos móveis** para realização das chamadas e dificuldades quanto a qualidade da **rede de internet móvel** deverão ser levados em consideração.
+
+Para aceitar este desafio basta clicar aqui.
 
 Link para referência: https://drive.google.com/open?id=1Qk3xC3flznblP4RcjocULvD4H3j39T-J
