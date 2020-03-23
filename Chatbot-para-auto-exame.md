@@ -44,12 +44,4 @@ Link para maiores informações: [Q&A Sobre Corona Vírus - OMS (em inglês)](ht
 5. Salvar os dados capturados, enviando-os para uma serviço externo.
 
 6. Referente aos resultados calculados das recomendações de direcionamentos ao usuário, permitir que estes resultados sejam configuráveis.
-
----
-
-# Como realizar
-
-* Para iniciar, realize o fork deste repositório
-* Para organização dos sprints entre os membros da equipe, basta ir no link referente ao projeto [aqui](https://github.com/eagle-id/hackathon-covid-19/projects/1) 
-
  
