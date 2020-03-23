@@ -12,7 +12,7 @@ Para aceitar este desafio basta clicar [aqui](https://github.com/eagle-id/chatbo
 ### Chat para atendimento via mensagem
 Este desafio consiste em desenvolver chat de atendimento, que possibilite que o atendente converse com mais de um usuário simultaneamente. A solução desenvolvida deverá levar em conta a possibilidade de haver um grande número de usuários solicitando atendimento ao mesmo tempo, seria desejável a possibilidade de que se possa configurar a ordem da fila de espera para o atendimento via chat. _Ex: Por ordem de chegada ou de gravidade dos sintomas_
 
-Para aceitar este desafio basta clicar [aqui](https://github.com/eagle-id/hackathon-covid-19/wiki/Chat---Atendimento-por-mensagem). 
+Para aceitar este desafio basta clicar [aqui](https://github.com/eagle-id/chat-atendimento-por-mensagem). 
 
 ---
 
