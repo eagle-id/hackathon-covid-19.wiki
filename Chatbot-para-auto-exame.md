@@ -45,10 +45,10 @@ Link para maiores informações: [Q&A Sobre Corona Vírus - OMS (em inglês)](ht
 
 6. Referente aos resultados calculados das recomendações de direcionamentos ao usuário, permitir que estes resultados sejam configuráveis.
  
-Árvore de decisão
-### BOAS ViNDAS AO CHAT
+### Árvore de decisão
+## BOAS ViNDAS AO CHAT
      (Texto introdutorio)
-### BOTAO DE OPCOES
+## BOTAO DE OPCOES
 * QUERO AJUDA PROFISSIONAL
 * QUERO INFORMACAO
 * QUERO SER PROFISSIONAL VOLUNTARIO
@@ -56,9 +56,9 @@ Link para maiores informações: [Q&A Sobre Corona Vírus - OMS (em inglês)](ht
 * QUERO ME QUALIFICAR 
 * QUERO DICAS DE COMO TRABALHAR DE CASA (HOME OFFICE)
 * QUERO E BUSCO ORIENTACAO ESPIRITUAL
-### QUERO AJUDA PROFISSIONAL
+## QUERO AJUDA PROFISSIONAL
      (Texto introdutorio)
-### BOTOES DE OPCOES:
+## BOTOES DE OPCOES:
 * PSICOLOGO
 * ADVOGADO
 * NUTRICIONISTA
@@ -74,27 +74,27 @@ Link para maiores informações: [Q&A Sobre Corona Vírus - OMS (em inglês)](ht
 * FARMACEUTICO
 * BIOMEDICO
 * ORIENTADOR ESPIRITUAL
-### QUERO INFORMACAO
+## QUERO INFORMACAO
 (Texto introdutório)
-### BOTOES DE OPCOES:
+## BOTOES DE OPCOES:
 * RECOMENDACOES DE PREVENCAO AO COVID 19
 * DIETA ALIMENTAR
 * MEDICACOES
 * EXERCICIOS FISICOS
 * PREVENCAO PARA IDOSOS
-### QUERO ME QUALIFICAR
+## QUERO ME QUALIFICAR
 (Texto introdutório)
 * LINKS DE SITES DE OFERTA DE CURSOS FREE EAD
 * ...
 * LINK PARA  SITE UNISINOS
-### QUERO DICAS DE COMO TRABALHAR DE CASA
+## QUERO DICAS DE COMO TRABALHAR DE CASA
 (Texto introdutório)
 * LINKS DE TEXTOS
 * ...
 * LINKS DE SITES
 * .... 
-### QUERO E BUSCO ORIENTACAO ESPIRITUAL
+## QUERO E BUSCO ORIENTACAO ESPIRITUAL
 (Texto introdutório)
-### BOTOES DE OPCOES:
-# ALGUEM ORAR COMIGO
-# ALGUEM PARA CONVERSAR
+## BOTOES DE OPCOES:
+* ALGUEM ORAR COMIGO
+* ALGUEM PARA CONVERSAR
