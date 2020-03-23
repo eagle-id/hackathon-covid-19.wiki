@@ -11,4 +11,6 @@ A funcionalidade do chat deverá permitir que:
 
   **- Dados Pessoais** (_Nome, telefone e data de nascimento_)
 
-  **- Sintomas**
+  **- Sintomas** (Descrição dos sintomas apresentados pelo usuário)
+
+  **- Informações relevantes** (Se o usuário saiu do país, se teve contato com pessoas infectadas, etc..)
